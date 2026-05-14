@@ -1,0 +1,30 @@
+Service : Chat discussion entre utilisateur
+
+Description : 
+Permet d'envoyer des messages à un utilisateur ou à un groupe utilisateur.
+
+Entités :
+- utilisateur (id, name)
+- Message (id, content, date)
+- Groupe   (id, name, users[], owner_id )
+
+Opérations :
+- Envoyer des messages instantanés
+- Savoir quels utilisateurs sont dans le groupe
+- Avoir l'historique des messages
+- 20 messages/min max
+
+Transformation spécifique → générique :
+| Spécifique                           | Générique              |
+|--------------------------------------|------------------------|
+| Message                              | Texte                  |
+| Utilisateur                          | Expiditeur/Destinataire |
+|                                      |                        |
+|                                      |                        |
+
+Cas d'usage validant la réutilisabilité :
+1. Assstance technique : Aider un ou groupe de personne pour un problème
+2. 
+3. travail : travail en équipe
+4. Gestion: Chaque groupe à un admin
+5. 

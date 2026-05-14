@@ -1,0 +1,25 @@
+user{
+    "_id": "ObjectID",
+    "name": "string",
+}
+
+message{
+   "_id": "ObjectID",
+   "content": "string",
+   "created_at": "date",
+   "sender_id": "user_id",
+   "groupe_id": "groupe_id"
+}
+
+groupe{
+    "_id": "ObjectID",
+    "name": "string",
+    "users": [],
+    "owner_id": "user_id"
+}
+
+//Receive {
+    //"_id": "ObjectID",
+    //"groupe_receive": "groupe_id",
+    //"user_receive": "user_id"
+//}
